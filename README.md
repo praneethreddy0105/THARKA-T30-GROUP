@@ -1,0 +1,1 @@
+# THARKA-T30-GROUP
